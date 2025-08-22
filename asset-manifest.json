@@ -1,0 +1,36 @@
+{
+  "files": {
+    "main.css": "/utopiavip/static/css/main.629f78ca.css",
+    "main.js": "/utopiavip/static/js/main.26553a96.js",
+    "static/media/tour1.jpg": "/utopiavip/static/media/tour1.19c1838fa27895810a01.jpg",
+    "static/media/tour3.jpg": "/utopiavip/static/media/tour3.ae42cbc71a8d4d77056e.jpg",
+    "static/media/tour2.jpg": "/utopiavip/static/media/tour2.2fe97b8c66c6c5d265d7.jpg",
+    "static/media/tour4.jpg": "/utopiavip/static/media/tour4.7b515bd51b310fd5254a.jpg",
+    "static/media/bag3.jpg": "/utopiavip/static/media/bag3.a241530648ba6a0c2013.jpg",
+    "static/media/bag1.jpg": "/utopiavip/static/media/bag1.c4af30857e3b4e227acb.jpg",
+    "static/media/bag2.jpg": "/utopiavip/static/media/bag2.f1772aa73bb569df1e9d.jpg",
+    "static/media/bag4.jpg": "/utopiavip/static/media/bag4.d17594e28a23c5f6be93.jpg",
+    "static/media/bag5.jpg": "/utopiavip/static/media/bag5.86478f3046a5ebc9f7aa.jpg",
+    "static/media/re2.jpg": "/utopiavip/static/media/re2.0af848fc58b74c6418a7.jpg",
+    "static/media/re1.jpg": "/utopiavip/static/media/re1.ef802a48fe12c413ea59.jpg",
+    "static/media/re3.jpg": "/utopiavip/static/media/re3.0ad70f749136b2d9d7e4.jpg",
+    "static/media/re5.jpg": "/utopiavip/static/media/re5.97fbc687a1b533a8a9ad.jpg",
+    "static/media/re4.jpg": "/utopiavip/static/media/re4.08d7cab34ce41cb6d9c5.jpg",
+    "static/media/geo7.jpg": "/utopiavip/static/media/geo7.be7ef73c2efa5a68f6a0.jpg",
+    "static/media/geo2.jpg": "/utopiavip/static/media/geo2.9d565fe2da2b92142d76.jpg",
+    "static/media/geo4.jpg": "/utopiavip/static/media/geo4.b389238ef33056ab7842.jpg",
+    "static/media/geo6.jpg": "/utopiavip/static/media/geo6.1584ab5e7b39d2eaa5c4.jpg",
+    "static/media/geo5.jpg": "/utopiavip/static/media/geo5.291d23fa7cc94d32c1df.jpg",
+    "static/media/geo8.jpg": "/utopiavip/static/media/geo8.6cb377159425b9b100b1.jpg",
+    "static/media/logo2.png": "/utopiavip/static/media/logo2.aae54132df7075447e39.png",
+    "static/media/icn3.png": "/utopiavip/static/media/icn3.f1cc80fbf3359b62179c.png",
+    "static/media/phone.png": "/utopiavip/static/media/phone.62bb06542ddca2a70cdd.png",
+    "index.html": "/utopiavip/index.html",
+    "main.629f78ca.css.map": "/utopiavip/static/css/main.629f78ca.css.map",
+    "main.26553a96.js.map": "/utopiavip/static/js/main.26553a96.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.629f78ca.css",
+    "static/js/main.26553a96.js"
+  ]
+}
